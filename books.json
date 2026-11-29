@@ -538,6 +538,82 @@
     200
    ],
    "amazon_url": "https://www.amazon.com/dp/B0HS17S6JN"
+  },
+  {
+   "slug": "bible-word-search-large-print-printable",
+   "title": "Sunday Porch: Large Print Bible Word Search",
+   "short": "large print Bible word search",
+   "sample_pdf": "sunday-porch-free-sample.pdf",
+   "cover_front": "cover_bws_front.png",
+   "seo_title": "Free Printable Large Print Bible Word Search for Seniors (PDF)",
+   "seo_desc": "Free printable large print Bible word searches for seniors and adults: Creation and the Garden of Eden, with King James verses, bold letters and answers.",
+   "h1": "Free printable large print Bible word search",
+   "lede": "Two large print Bible word searches, In the Beginning and The Garden of Eden, each opening with a King James verse. Bold letters, words straight from Scripture, answers included.",
+   "sample_text": "The How to Play page, the first two puzzles and the answers.",
+   "facts": [
+    "80 word searches from favorite Bible stories, one big puzzle per page",
+    "Every word in every list comes from the King James text of that story",
+    "Bold 20-point letters and only 16 words per puzzle",
+    "Easy to hard: across and down first, then diagonals, then any direction",
+    "Each page says where to read the whole story; large answer keys at the back"
+   ],
+   "card_title": "Bible word search",
+   "card_text": "Two big-print Bible story word searches with KJV verses. Free to print.",
+   "pin_headline": [
+    "Bible",
+    "Word Search",
+    "to Print"
+   ],
+   "pin_footer": "Large print • King James verses • Answers",
+   "pin_bg": [
+    40,
+    58,
+    86
+   ],
+   "pin_accent": [
+    244,
+    214,
+    150
+   ],
+   "amazon_url": "https://www.amazon.com/dp/B0HSLZ5X7R"
+  },
+  {
+   "slug": "bible-verse-cryptograms-printable",
+   "title": "Mustard Seed Cryptograms: Large Print Bible Verses",
+   "short": "Bible verse cryptograms",
+   "sample_pdf": "mustard-seed-free-sample.pdf",
+   "cover_front": "cover_bc_front.png",
+   "seo_title": "Free Printable Bible Verse Cryptograms for Adults (Large Print PDF)",
+   "seo_desc": "Free printable large print Bible cryptograms: decode three King James verses with hint letters and a letter tracker. Clear instructions and answers included.",
+   "h1": "Free printable Bible verse cryptograms",
+   "lede": "Three large print Bible verse cryptograms with hint letters to get you started and a letter tracker under each puzzle. Clear how-to page and answers included.",
+   "sample_text": "The How to Solve page with a worked example, the first three puzzles and the answers.",
+   "facts": [
+    "350 well-loved King James verses to decode",
+    "Hint letters on every puzzle: three for Easy, two for Medium, one for Hard",
+    "Big, bold coded letters with room to write, and a letter tracker",
+    "Every verse checked word for word against the King James text",
+    "Large print solutions with each verse's reference"
+   ],
+   "card_title": "Bible verse cryptograms",
+   "card_text": "Three large print KJV verse cryptograms with hints. Free to print.",
+   "pin_headline": [
+    "Bible Verse",
+    "Cryptograms",
+    "to Print"
+   ],
+   "pin_footer": "Large print • Hint letters • Answers",
+   "pin_bg": [
+    28,
+    50,
+    34
+   ],
+   "pin_accent": [
+    232,
+    196,
+    110
+   ],
+   "amazon_url": "https://www.amazon.com/dp/B0HSPGVDSV"
   }
  ],
  "coloring": {
