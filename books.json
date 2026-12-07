@@ -614,6 +614,82 @@
     110
    ],
    "amazon_url": "https://www.amazon.com/dp/B0HSPGVDSV"
+  },
+  {
+   "slug": "psalms-word-search-large-print-printable",
+   "title": "Morning Psalms: Large Print Psalms Word Search",
+   "short": "Psalms word search",
+   "sample_pdf": "morning-psalms-free-sample.pdf",
+   "cover_front": "cover_ps_front.png",
+   "seo_title": "Free Printable Large Print Psalms Word Search (PDF)",
+   "seo_desc": "Free printable large print word searches from the Psalms for seniors and adults: Psalm 1 and Psalm 4 with King James verses, bold letters and answers.",
+   "h1": "Free printable large print Psalms word search",
+   "lede": "Two large print word searches from the Psalms, The Tree by the River (Psalm 1) and Peace at Bedtime (Psalm 4), each opening with a King James verse. Bold letters, words straight from Scripture, answers included.",
+   "sample_text": "The How to Play page, the first two puzzles and the answers.",
+   "facts": [
+    "80 word searches from best-loved Psalms, one big puzzle per page",
+    "Every word in every list comes from the King James text of that psalm",
+    "Bold 20-point letters and only 16 words per puzzle",
+    "Easy to hard: across and down first, then diagonals, then any direction",
+    "Large answer keys at the back"
+   ],
+   "card_title": "Psalms word search",
+   "card_text": "Two big-print word searches from the Psalms with KJV verses. Free to print.",
+   "pin_headline": [
+    "Psalms",
+    "Word Search",
+    "to Print"
+   ],
+   "pin_footer": "Large print • King James verses • Answers",
+   "pin_bg": [
+    52,
+    70,
+    98
+   ],
+   "pin_accent": [
+    244,
+    214,
+    150
+   ],
+   "amazon_url": "https://www.amazon.com/dp/B0HT8Z3RJX"
+  },
+  {
+   "slug": "women-of-the-bible-word-search-printable",
+   "title": "Tea with Ruth & Esther: Women of the Bible Word Search",
+   "short": "women of the Bible word search",
+   "sample_pdf": "tea-with-ruth-free-sample.pdf",
+   "cover_front": "cover_wm_front.png",
+   "seo_title": "Free Printable Women of the Bible Word Search, Large Print (PDF)",
+   "seo_desc": "Free printable large print women of the Bible word searches: Eve and Hagar, with King James verses, bold letters and answers. Great for women's Bible study.",
+   "h1": "Free printable women of the Bible word search",
+   "lede": "Two large print word searches from the stories of women of the Bible, Eve and Hagar, each opening with a King James verse. Bold letters, words straight from Scripture, answers included.",
+   "sample_text": "The How to Play page, the first two puzzles and the answers.",
+   "facts": [
+    "60 word searches from the stories of faithful women, one big puzzle per page",
+    "Sarah, Ruth and Naomi, Hannah, Esther, Mary, Martha, Lydia and many more",
+    "Every word in every list comes from the King James text of her story",
+    "Bold 20-point letters and only 16 words per puzzle",
+    "Each page says where to read her story; large answer keys at the back"
+   ],
+   "card_title": "Women of the Bible word search",
+   "card_text": "Two big-print word searches from the stories of women of the Bible. Free to print.",
+   "pin_headline": [
+    "Women of the Bible",
+    "Word Search",
+    "to Print"
+   ],
+   "pin_footer": "Large print • King James verses • Answers",
+   "pin_bg": [
+    112,
+    62,
+    78
+   ],
+   "pin_accent": [
+    248,
+    222,
+    200
+   ],
+   "amazon_url": "https://www.amazon.com/dp/B0HT961KKJ"
   }
  ],
  "coloring": {
