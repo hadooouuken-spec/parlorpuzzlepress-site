@@ -142,3 +142,7 @@ New board "Large Print Bible Word Search and Puzzles".
 - bible-word-search-large-print-printable-pin.jpg: "Large Print Bible Word Search for Seniors (Free Printable)" -> /bible-word-search-large-print-printable/
 - bible-verse-cryptograms-printable-pin.jpg: "Bible Verse Cryptograms for Adults (Free Printable, Large Print)" -> /bible-verse-cryptograms-printable/
 Profile after: 17 scheduled pins pending (through Dec 20), 2 followers.
+
+## 2026-12-07: Morning Psalms + Tea with Ruth & Esther pins (published live, board Large Print Bible Word Search and Puzzles, AI-modified on)
+- psalms-word-search-large-print-printable-pin.jpg: "Large Print Psalms Word Search (Free Printable)" -> /psalms-word-search-large-print-printable/
+- women-of-the-bible-word-search-printable-pin.jpg: "Women of the Bible Word Search, Large Print (Free Printable)" -> /women-of-the-bible-word-search-printable/
