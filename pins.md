@@ -146,3 +146,8 @@ Profile after: 17 scheduled pins pending (through Dec 20), 2 followers.
 ## 2026-12-07: Morning Psalms + Tea with Ruth & Esther pins (published live, board Large Print Bible Word Search and Puzzles, AI-modified on)
 - psalms-word-search-large-print-printable-pin.jpg: "Large Print Psalms Word Search (Free Printable)" -> /psalms-word-search-large-print-printable/
 - women-of-the-bible-word-search-printable-pin.jpg: "Women of the Bible Word Search, Large Print (Free Printable)" -> /women-of-the-bible-word-search-printable/
+
+## 2026-12-15: How Sweet the Sound + Fitly Spoken pins (published live, board Large Print Bible Word Search and Puzzles, AI-modified on)
+- hymns-word-search-large-print-printable-pin.jpg: "Large Print Hymns Word Search (Free Printable)" -> /hymns-word-search-large-print-printable/
+- bible-word-scramble-printable-pin.jpg: "Bible Word Scramble for Adults, Large Print (Free Printable)" -> /bible-word-scramble-printable/
+Pinterest 30d to 12-15: 1.54k impressions (+11%), 76 engagements, 10 saves. Account switch now via top-right chevron > Your accounts.
