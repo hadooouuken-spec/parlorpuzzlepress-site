@@ -690,6 +690,82 @@
     200
    ],
    "amazon_url": "https://www.amazon.com/dp/B0HT961KKJ"
+  },
+  {
+   "slug": "hymns-word-search-large-print-printable",
+   "title": "How Sweet the Sound: Large Print Hymns Word Search",
+   "short": "hymns word search",
+   "sample_pdf": "how-sweet-the-sound-free-sample.pdf",
+   "cover_front": "cover_hy_front.png",
+   "seo_title": "Free Printable Large Print Hymns Word Search (PDF)",
+   "seo_desc": "Free printable large print word searches from old hymns: Amazing Grace and Rock of Ages, with the opening line of each hymn, bold letters and answers.",
+   "h1": "Free printable large print hymns word search",
+   "lede": "Two large print word searches from beloved old hymns, Amazing Grace and Rock of Ages, each opening with the first line of the hymn. Bold letters, words straight from the hymn, answers included.",
+   "sample_text": "The How to Play page, the first two puzzles and the answers.",
+   "facts": [
+    "60 word searches from beloved old hymns, one big puzzle per page",
+    "It Is Well with My Soul, Blessed Assurance, Abide with Me, How Firm a Foundation and many more",
+    "Every word in every list comes from the words of that hymn",
+    "Bold 20-point letters and only 16 words per puzzle",
+    "Each page names the hymn writer and year; hymn index up front, answers at the back"
+   ],
+   "card_title": "Hymns word search",
+   "card_text": "Two big-print word searches from Amazing Grace and Rock of Ages. Free to print.",
+   "pin_headline": [
+    "Old Hymns",
+    "Word Search",
+    "to Print"
+   ],
+   "pin_footer": "Large print • Beloved hymns • Answers",
+   "pin_bg": [
+    62,
+    44,
+    40
+   ],
+   "pin_accent": [
+    244,
+    214,
+    150
+   ],
+   "amazon_url": "https://www.amazon.com/dp/B0HV5YYQKN"
+  },
+  {
+   "slug": "bible-word-scramble-printable",
+   "title": "Fitly Spoken: Large Print Bible Word Scramble",
+   "short": "Bible word scramble",
+   "sample_pdf": "fitly-spoken-free-sample.pdf",
+   "cover_front": "cover_fs_front.png",
+   "seo_title": "Free Printable Bible Word Scramble for Adults, Large Print (PDF)",
+   "seo_desc": "Free printable large print Bible word scramble puzzles for adults and seniors: 12 favorite King James verses, one missing word each, answers included.",
+   "h1": "Free printable large print Bible word scramble",
+   "lede": "Two pages of Bible verse scrambles in large print: twelve favorite King James verses, each with one word missing and its letters mixed up. Read the verse, unscramble the word, check the answers.",
+   "sample_text": "The How to Play page, the first two puzzles and the answer page.",
+   "facts": [
+    "64 puzzles from 384 favorite King James verses, Genesis to Revelation",
+    "Six verses per page, with a box for every letter of the answer",
+    "Easy puzzles give the first letter; hard puzzles have longer words",
+    "Every verse checked word for word against the King James text",
+    "All answers at the back of the book"
+   ],
+   "card_title": "Bible word scramble",
+   "card_text": "Twelve large print King James verses with one word to unscramble. Free to print.",
+   "pin_headline": [
+    "Bible Verse",
+    "Word Scramble",
+    "to Print"
+   ],
+   "pin_footer": "Large print • King James verses • Answers",
+   "pin_bg": [
+    46,
+    72,
+    52
+   ],
+   "pin_accent": [
+    244,
+    214,
+    150
+   ],
+   "amazon_url": "https://www.amazon.com/dp/B0HV5P5S2B"
   }
  ],
  "coloring": {
