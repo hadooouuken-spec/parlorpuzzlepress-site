@@ -766,6 +766,44 @@
     150
    ],
    "amazon_url": "https://www.amazon.com/dp/B0HV5P5S2B"
+  },
+  {
+   "amazon_url": "https://www.amazon.com/dp/B0HWCR6R7F",
+   "card_text": "A cozy murder mystery in big 16-point type, with its logic grid. Free to print.",
+   "card_title": "Large print murder mystery puzzle",
+   "cover_front": "cover_wdlp_front.png",
+   "facts": [
+    "50 cozy murder mysteries, Easy and Medium only",
+    "Big 16-point type: each case fits on one page",
+    "A large solving grid facing every case",
+    "Every case checked by computer: one solution, no guessing",
+    "A worked example up front and step-by-step solutions at the back"
+   ],
+   "h1": "Free printable large print murder mystery puzzle",
+   "lede": "An easy cozy case from Whodunit Logic Puzzles Large Print, set in big 16-point type. Read the clues, fill in the grid, and name the killer and the weapon.",
+   "pin_accent": [
+    226,
+    182,
+    92
+   ],
+   "pin_bg": [
+    40,
+    22,
+    30
+   ],
+   "pin_footer": "Large print • Free case • Grid included",
+   "pin_headline": [
+    "Large Print",
+    "Murder Mystery",
+    "Puzzle"
+   ],
+   "sample_pdf": "whodunit-large-print-free-sample.pdf",
+   "sample_text": "Case 1 from the book, with its solving grid.",
+   "seo_desc": "A free printable large print murder mystery logic puzzle for adults and seniors: a cozy case in 16-point type, four suspects and a logic grid.",
+   "seo_title": "Free Printable Large Print Murder Mystery Logic Puzzle for Seniors",
+   "short": "large print murder mystery puzzle",
+   "slug": "large-print-murder-mystery-puzzle-printable",
+   "title": "Whodunit Logic Puzzles Large Print"
   }
  ],
  "coloring": {
