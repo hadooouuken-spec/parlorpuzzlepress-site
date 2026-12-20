@@ -151,3 +151,10 @@ Profile after: 17 scheduled pins pending (through Dec 20), 2 followers.
 - hymns-word-search-large-print-printable-pin.jpg: "Large Print Hymns Word Search (Free Printable)" -> /hymns-word-search-large-print-printable/
 - bible-word-scramble-printable-pin.jpg: "Bible Word Scramble for Adults, Large Print (Free Printable)" -> /bible-word-scramble-printable/
 Pinterest 30d to 12-15: 1.54k impressions (+11%), 76 engagements, 10 saves. Account switch now via top-right chevron > Your accounts.
+
+## 2026-12-20: Whodunit Large Print pin (published live, board Murder Mystery Logic Puzzles, AI-modified on)
+- large-print-murder-mystery-puzzle-printable-pin.jpg: "Large Print Murder Mystery Puzzle for Seniors (Free Printable)" -> /large-print-murder-mystery-puzzle-printable/
+
+## 2026-12-20: v7 batch (make_pins_v7.py, pins_v7.json), scheduled 12:00 PM, AI-modified on
+12-22 v7-lp-mystery (Murder Mystery) · 12-24 v7-quiet-week (Cryptograms) · 12-26 v7-psalms-new-year (Bible) · 12-28 v7-mystery-shelf (Murder Mystery) · 12-30 v7-brain-resolution (Cryptograms) · 01-01 v7-hymns-sunday (Bible) · 01-03 v7-winter-sudoku (Cryptograms) · 01-05 v7-bible-shelf (Bible) · 01-07 v7-book2-case (Murder Mystery) · 01-09 v7-seed-catalog (Cryptograms)
+Date gotcha now: typing the date does not stick; click the date field, use the calendar (next-month arrow for January). Pinterest only allows scheduling ~30 days ahead. Next batch due by about Jan 5 to cover Jan 11+.
