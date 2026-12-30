@@ -158,3 +158,12 @@ Pinterest 30d to 12-15: 1.54k impressions (+11%), 76 engagements, 10 saves. Acco
 ## 2026-12-20: v7 batch (make_pins_v7.py, pins_v7.json), scheduled 12:00 PM, AI-modified on
 12-22 v7-lp-mystery (Murder Mystery) · 12-24 v7-quiet-week (Cryptograms) · 12-26 v7-psalms-new-year (Bible) · 12-28 v7-mystery-shelf (Murder Mystery) · 12-30 v7-brain-resolution (Cryptograms) · 01-01 v7-hymns-sunday (Bible) · 01-03 v7-winter-sudoku (Cryptograms) · 01-05 v7-bible-shelf (Bible) · 01-07 v7-book2-case (Murder Mystery) · 01-09 v7-seed-catalog (Cryptograms)
 Date gotcha now: typing the date does not stick; click the date field, use the calendar (next-month arrow for January). Pinterest only allows scheduling ~30 days ahead. Next batch due by about Jan 5 to cover Jan 11+.
+
+## 2026-12-29: Whodunit Book 3 + Large Print Volume 2 pins (published live, board Murder Mystery Logic Puzzles, AI-modified on)
+- highland-castle-murder-mystery-puzzle-printable-pin.jpg: "Murder at the Highland Games: Free Printable Logic Puzzle" -> /highland-castle-murder-mystery-puzzle-printable/
+- large-print-logic-puzzle-printable-museum-mystery-pin.jpg: "Large Print Murder Mystery Logic Puzzle: Free Museum Case" -> /large-print-logic-puzzle-printable-museum-mystery/
+
+## 2026-12-29: v8 batch (make_pins_v8.py, pins_v8.json), scheduled 12:00 PM, AI-modified on
+01-11 v8-castle-case (Murder Mystery) · 01-13 v8-memory-lane (Cryptograms) · 01-15 v8-ruth-esther (Bible) · 01-17 v8-museum-case (Murder Mystery) · 01-19 v8-puzzle-day (Cryptograms) · 01-21 v8-scramble (Bible) · 01-23 v8-date-night (Murder Mystery) · 01-25 v8-secret-quote (Cryptograms) · 01-27 v8-activity-table (Cryptograms)
+Next batch covers Jan 29+; can be scheduled from about Jan 10 (limit is 29 days ahead).
+Click positions 12-29 (viewport 1568x753), after scroll 5: AI toggle (852,630), later toggle (852,587), scroll 5 again, date (900,597), next month (1040,337), confirm Schedule (812,467).
