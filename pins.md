@@ -167,3 +167,8 @@ Date gotcha now: typing the date does not stick; click the date field, use the c
 01-11 v8-castle-case (Murder Mystery) · 01-13 v8-memory-lane (Cryptograms) · 01-15 v8-ruth-esther (Bible) · 01-17 v8-museum-case (Murder Mystery) · 01-19 v8-puzzle-day (Cryptograms) · 01-21 v8-scramble (Bible) · 01-23 v8-date-night (Murder Mystery) · 01-25 v8-secret-quote (Cryptograms) · 01-27 v8-activity-table (Cryptograms)
 Next batch covers Jan 29+; can be scheduled from about Jan 10 (limit is 29 days ahead).
 Click positions 12-29 (viewport 1568x753), after scroll 5: AI toggle (852,630), later toggle (852,587), scroll 5 again, date (900,597), next month (1040,337), confirm Schedule (812,467).
+
+## 2026-12-30: Whodunit Book 4 + Large Print Volume 3 pins (published live, board Murder Mystery Logic Puzzles, AI-modified on)
+- masquerade-ball-murder-mystery-puzzle-printable-pin.jpg: "Murder at the Masquerade Ball: Free Printable Logic Puzzle" -> /masquerade-ball-murder-mystery-puzzle-printable/
+- large-print-murder-mystery-logic-puzzle-clock-shop-pin.jpg: "Large Print Murder Mystery Logic Puzzle: The Clock Shop (Free)" -> /large-print-murder-mystery-logic-puzzle-clock-shop/
+Board pick: scroll 5 first, click Board (1050,372), type Murder, click result (978,476), then AI toggle (852,630).
